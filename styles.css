@@ -246,3 +246,6 @@ button, input, textarea, select { font: inherit; }
 .brand__logo--lg { height: 84px; }
 @media (min-width: 960px) { .brand__logo { height: 52px; } .brand__logo--lg { height: 96px; } }
 .hours td { line-height: 1.5; }
+
+.gallery li:last-child { grid-column: span 2; aspect-ratio: auto; min-height: 160px; }
+@media (min-width: 900px) { .gallery li:last-child { grid-column: span 3; } }
