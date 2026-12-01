@@ -47,7 +47,7 @@
   });
 
   /* Aberto ou fechado agora (America/Sao_Paulo) */
-  var WEEK = [[480, 1140]];
+  var WEEK = [[480, 720], [810, 1065]];
   var HOURS = { 0: [], 1: WEEK, 2: WEEK, 3: WEEK, 4: WEEK, 5: WEEK, 6: [[480, 720]] };
   var NAMES = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
   function now() {
